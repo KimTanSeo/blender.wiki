@@ -24,4 +24,4 @@ Access via *Edit → Preferences*.
 - **CUDA / OptiX / Metal:** Enable GPU rendering.  
 - **Memory & Undo Steps:** Adjust for performance.  
 
-**Next:** [Task: Install Blender (Windows)](https://github.com/KimTanSeo/blender/wiki/Task:-Install-Blender-(Windows))
+**Next:** [Reference: Community 🥇 ](https://github.com/KimTanSeo/blender/wiki/Reference:-Community)
