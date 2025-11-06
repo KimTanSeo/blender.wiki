@@ -28,7 +28,7 @@ Access via *Edit → Preferences*.
 Define default directories for renders, textures, and scripts.
 </li>
 <li>
-<p><strong>Memory &amp; Undo Steps:</strong> Adjust for performance.</p>
+<p><strong>Memory and Undo Steps:</strong> Adjust for performance.</p>
 </li>
 </ul>
 <h3>File Paths</h3>
