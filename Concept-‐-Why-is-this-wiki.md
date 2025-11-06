@@ -9,12 +9,13 @@ Blender documentation is written entertainingly and enganging. <br>
 It is certainly understandable even for non-native speakers. <br>
 
 ### Reading as a non-native
-<p> But I had to think twice with this one: <br> 
-What is 'coarse'?  
-What's 'daunting' 
-Do do I 'grasp'? 
-<br> <br>
-As an idea, as an experiment, is it possible to make the content even more enganging? 
+But I had to think twice with this one: <br> 
+* How to 'coarse'?
+* What is 'daunting'
+* Do I 'grasp'? 
+
+## Simpler but more enganging?
+<p> As an idea, as an experiment, is it possible to make the content even more enganging? 
 <br> For example thru making the text easier to understand for non-native English speakers? </p>
 
 
@@ -27,6 +28,7 @@ Is there a ****trade-off**** between ****comprehensibility**** and entertaining 
 The standard that follows will serve as guidline: <br> 
 ****ASD1000STE – Simplified Technical English****.
 
+## Tools
 ### Guideline
 For reference, see [https://www.asd-ste100.org/](https://www.asd-ste100.org/)
 
