@@ -1,5 +1,5 @@
 ## Blender Shortcuts
-<p>The list below shows <strong>keyboard shortcuts</strong> you can use in Blender.< /p>
+<p>The list below shows <strong>keyboard shortcuts</strong> you can use in Blender.</p>
 ### Keyboard shortcuts
 
 Action | Shortcut
