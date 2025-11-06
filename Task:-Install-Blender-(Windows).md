@@ -36,4 +36,5 @@ Open Blender and verify that the **default startup scene** appears — a cube, c
 - Adjust language and keyboard shortcuts under *Edit → Preferences*.
 
 **Next:** [Reference: System Requirements and Preferences](https://github.com/KimTanSeo/blender/wiki/Reference:-System-Requirements-and-Preferences)
+
 ---
