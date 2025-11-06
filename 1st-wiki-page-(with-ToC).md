@@ -1,5 +1,7 @@
 Welcome to the blender wiki!
 
+?ToC only for this page, or linking also possible between pages?
+
 # Table of contents
 1. [heading](#heading)
 2. [heading 2 (2)](#heading-2-(2))
