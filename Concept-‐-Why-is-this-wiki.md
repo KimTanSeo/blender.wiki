@@ -10,9 +10,9 @@ It is certainly understandable even for non-native speakers. <br>
 
 ### Reading as a non-native
 <p> But I had to think twice with this one: <br> 
-* What is 'coarse'?  
-* What's 'daunting' 
-* Do do I 'grasp'? 
+What is 'coarse'?  
+What's 'daunting' 
+Do do I 'grasp'? 
 <br> <br>
 As an idea, as an experiment, is it possible to make the content even more enganging? 
 <br> For example thru making the text easier to understand for non-native English speakers? </p>
