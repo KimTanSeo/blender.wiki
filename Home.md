@@ -10,9 +10,11 @@ It is certainly understandable even for non-native speakers. <br>
 
 ### Reading as a non-native
 <p> But I had to think twice with this one: <br> 
-What does '**coarse**' mean? What is '**daunting**', what do I '**grasp**'? <br>
+What does 'coarse' mean? What is 'daunting', what do I 'grasp'? 
+<br> <br>
 As an idea, as an experiment, is it possible to make the content even more enganging? 
 <br> For example thru making the text easier to understand for non-native English speakers? </p>
+
 
 ### Simple English vs An Entertaining Read - a trade-off?
 What must be sacrificed, what has to give for the goal to make it easier to understand for non-natives? <br>
