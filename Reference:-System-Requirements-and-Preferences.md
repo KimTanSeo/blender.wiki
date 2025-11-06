@@ -24,15 +24,4 @@ Access via *Edit → Preferences*.
 - **CUDA / OptiX / Metal:** Enable GPU rendering.  
 - **Memory & Undo Steps:** Adjust for performance.  
 
-### File Paths
-Define default directories for renders, textures, and scripts.
-</li>
-<li>
-<p><strong>Memory and Undo Steps:</strong> Adjust for performance.</p>
-</li>
-</ul>
-<h3>File Paths</h3>
-<p>Define default directories for renders, textures, and scripts.</p>
-
-</body>
-</html>
+**Next:** [Task: Install Blender (Windows)](https://github.com/KimTanSeo/blender/wiki/Task:-Install-Blender-(Windows))
