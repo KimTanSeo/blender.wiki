@@ -12,7 +12,7 @@ Welcome to the blender wiki!
 
 ### What you can do
 
-* **Modeling & Sculpting:** Build complex 3D geometry using mesh and sculpt tools.
+* **Modeling & Sculpturing:** Build complex 3D geometry using mesh and sculpt tools.
 * **Animation:** Keyframe animation, motion tracking, and rigging tools.
 * **Rendering:** Eevee (real-time) and Cycles (path-tracing) engines.
 * **Compositing & Video Editing:** Built-in node-based compositor and VSE.
