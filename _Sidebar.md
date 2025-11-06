@@ -1,2 +1,2 @@
-[Home](https://github.com/KimTanSeo/blender/wiki) <br>
+[Concept: Welcome to Blender](https://github.com/KimTanSeo/blender/wiki/Home-%E2%80%90-Welcome-to-Blender) <br>
 [Reference: System Requirements and Preferences](https://github.com/KimTanSeo/blender/wiki/Reference:-System-Requirements-and-Preferences)
