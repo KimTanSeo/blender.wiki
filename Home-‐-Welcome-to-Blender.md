@@ -17,4 +17,4 @@ Welcome to the blender wiki!
 * **Rendering:** Eevee (real-time) and Cycles (path-tracing) engines.
 * **Compositing & Video Editing:** Built-in node-based compositor and VSE.
 
-**Next:** 
+**Next:** [Task: Install Blender (Windows)](https://github.com/KimTanSeo/blender/wiki/Task:-Install-Blender-(Windows)
