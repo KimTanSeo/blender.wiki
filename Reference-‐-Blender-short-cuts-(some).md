@@ -12,5 +12,5 @@ Toggle Fullscreen Area | Ctrl + Space
 
 Key | Version | Shortcut
 --- | --- | ---
-Ctrl | as it is | Snap steps, making it easier to rotate an object by exactly 90°, for example.
-Ctrl | for target audience | Snap to coarse increments, making it easier to (say) rotate an object by exactly 90°.
+Ctrl | actual | Snap to coarse increments, making it easier to (say) rotate an object by exactly 90°.
+Ctrl | simpler | Let it click to . 
