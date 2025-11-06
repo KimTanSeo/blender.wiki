@@ -1,3 +1,6 @@
+Installing Blender
+
+---
 Welcome to the blender wiki!
 
 ?ToC only for this page, or linking also possible between pages?
