@@ -14,7 +14,7 @@
 
 ## Key Preferences
 
-Access via *Edit → Preferences*.
+Access via *Edit --> Preferences*.
 
 ### Interface
 - **Theme:** Customize colors and layout.  
