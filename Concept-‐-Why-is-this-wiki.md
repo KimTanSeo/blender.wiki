@@ -28,9 +28,14 @@ Is there a ****trade-off**** between ****comprehensibility**** and entertaining 
 The standard that follows will serve as guidline: <br> 
 ****ASD1000STE – Simplified Technical English****.
 
-## Tools
-### Guideline
+## Guideline
 For reference, see [https://www.asd-ste100.org/](https://www.asd-ste100.org/)
 
-### Target group
+## Target group
 Non-native English speakers with intermediate language skills 
+
+## Deliverables
+Wiki pages with comparison: <br>
+Actual documentation | Simplified documentation 
+--- | --- 
+coarse | ???
