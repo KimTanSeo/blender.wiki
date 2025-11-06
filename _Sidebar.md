@@ -1,1 +1,1 @@
--[# Reference: System Requirements and Preferences](url)
+[Reference: System Requirements and Preferences](https://github.com/KimTanSeo/blender/wiki/Reference:-System-Requirements-and-Preferences)
