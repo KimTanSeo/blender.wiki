@@ -1,4 +1,4 @@
-Welcome to the exeprimental blender wiki!
+Welcome to the experimental blender wiki!
 
 # Concept
 
