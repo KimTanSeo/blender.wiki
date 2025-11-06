@@ -26,19 +26,6 @@ Access via *Edit → Preferences*.
 
 ### File Paths
 Define default directories for renders, textures, and scripts.
-
-> ⚙️ *Tip:* For best performance, enable GPU rendering under **Preferences → System → Cycles Render Devices**.
-
-<p><strong>Theme:</strong> Customize colors and layout.</p>
-</li>
-<li>
-<p><strong>Language:</strong> Set UI language.</p>
-</li>
-</ul>
-<h3>System</h3>
-<ul>
-<li>
-<p><strong>CUDA / OptiX / Metal:</strong> Enable GPU rendering.</p>
 </li>
 <li>
 <p><strong>Memory &amp; Undo Steps:</strong> Adjust for performance.</p>
