@@ -1,6 +1,6 @@
 Welcome to the blender wiki!
 
-To navigate, use the sidebar to your left ->
+To **navigate**, use the **sidebar to your right** ->
 
 Or go to:
 
